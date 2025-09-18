@@ -1,0 +1,89 @@
+<DOCTYPE! html>
+<html>
+<head>
+<title>Profil Kartım</title>
+
+<style>
+	body {
+	  font-family: Arial, sans-serif; /* Yazı tipi */
+	  background: #f0f2f5;           /* Arka plan rengi */
+	  display: flex;                 /* Ortalamak için flexbox kullan */
+	  justify-content: center;       /* Yatayda ortala */
+	  align-items: center;           /* Dikeyde ortala */
+	  height: 100vh;                 /* Ekranın tamamını kapla */
+	}
+	card {
+  background: white;              /* Kartın arka planı beyaz */
+  width: 300px;                   /* Kart genişliği */
+  padding: 20px;                  /* İç boşluk */
+  border-radius: 15px;            /* Köşeleri yuvarlatma */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Hafif gölge efekti */
+  text-align: center;             /* İçindeki yazıları ortala */
+}
+
+.card img {
+  width: 120px;            /* Resim genişliği */
+  height: 120px;           /* Resim yüksekliği */
+  border-radius: 50%;      /* Resmi yuvarlak yapar */
+  object-fit: cover;       /* Resmin taşmasını engeller */
+  margin-bottom: 15px;     /* Altına boşluk bırakır */
+}
+
+.card h2 {
+  margin: 10px 0;          /* Başlığın üst-alt boşluğu */
+  color: #333;             /* Yazı rengi (koyu gri) */
+}
+
+.card p {
+  color: #555;             /* Açık gri yazı rengi */
+  font-size: 14px;         /* Yazı boyutu */
+  margin-bottom: 15px;     /* Altta boşluk bırak */
+}
+
+.social a {
+  margin: 0 8px;           /* Linkler arası boşluk */
+  text-decoration: none;   /* Alt çizgiyi kaldır */
+  color: white;            /* Yazı rengi beyaz */
+  background: #0077ff;     /* Arka plan mavi */
+  padding: 8px 12px;       /* İç boşluk (buton gibi görünmesi için) */
+  border-radius: 8px;      /* Köşeleri yuvarlat */
+  font-size: 14px;         /* Yazı boyutu */
+  transition: background 0.3s; /* Hover efekti için geçiş süresi */
+}
+
+.social a:hover {
+  background: #005bcc;     /* Linkin üzerine gelince daha koyu mavi olsun */
+}
+  </style>
+</head>
+
+<body>
+  <!-- Sayfada görünen içerik buradan başlıyor -->
+
+  <div class="card">
+    <!-- Profil kartı kapsayıcısı -->
+
+    <img src="foto.jpg" alt="Profil Fotoğrafı">
+
+    <!-- Profil fotoğrafı (internet üzerinden rastgele bir avatar). 
+         Kendi fotoğrafını kullanmak istersen, dosyayı aynı klasöre koyup "foto.jpg" yazabilirsin. -->
+
+    <h2>Tuğba Horoz</h2>
+    <!-- Profil ismi -->
+
+    <p>
+      Bilgisayar Mühendisliği öğrencisi. 
+      Kod yazmayı, tasarımı ve öğrenmeyi çok seviyorum 💻✨
+    </p>
+    <!-- Kısa tanıtım yazısı -->
+
+    <div class="social">
+      <!-- Sosyal medya linklerinin bulunduğu bölüm -->
+      <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+      <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+      <!-- target="_blank" linki yeni sekmede açar -->
+    </div>
+  </div>
+
+</body>
+</html>
